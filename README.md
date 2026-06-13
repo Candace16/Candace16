@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20there,%20I'm%20Anjali!&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%"/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Generation+Google+Scholar;AI+%26+ML+Engineer;Full-Stack+Developer;NLP+Enthusiast;Building+intelligent+systems&center=true&width=500&height=45&font=Fira+Code&color=36BCF7&vCenter=true&pause=1000">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+%26+ML+Engineer;Generation+Google+Scholar;Full-Stack+Developer;NLP+Enthusiast;Building+intelligent+systems&center=true&width=500&height=45&font=Fira+Code&color=36BCF7&vCenter=true&pause=1000">
 </div>
 
 ---
