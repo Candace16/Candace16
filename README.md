@@ -55,8 +55,7 @@ Real-Time Meeting Intelligence with Speaker Diarization using Whisper, PyAnnote,
 
 ---
 
-## 📈 Activity Graph (Instead of the Snake!)
-*Replacing the traditional snake with a dynamic, beautiful contribution area chart.*
+## 📈 Activity Graph
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Candace16&bg_color=0D1117&color=36BCF7&line=36BCF7&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity Graph" />
