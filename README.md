@@ -1,4 +1,4 @@
-<img src="./assets/profile.svg" width="100%" alt="Anjali Padaliya • Machine learning and distributed systems" />
+<img src="https://github.com/Candace16/Candace16/raw/dba9ebeca4e23aac20c34d9f2ad3f121c7b7a894/assets/profile.svg" width="100%" alt="Anjali Padaliya • Machine learning and distributed systems" />
 
 [LinkedIn](https://www.linkedin.com/in/anjali-padaliya-7a288b308/) · [Email](mailto:padaliaanjali8@gmail.com)
 
