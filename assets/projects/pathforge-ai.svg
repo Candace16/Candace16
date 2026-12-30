@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="144" viewBox="0 0 900 144" role="img" aria-labelledby="title">
+  <title id="title">PathForge AI · React · FastAPI · PostgreSQL</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes route {
+      0%, 8% { stroke-dashoffset: 100 }
+      70%, 92% { stroke-dashoffset: 0; opacity: 1 }
+      100% { stroke-dashoffset: 0; opacity: 0 }
+    }
+    .route { animation: route 5.6s ease-in-out infinite }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="0">
+      <stop offset=".51" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#bc8cff" stop-opacity=".11"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.65" fill="#bc8cff" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="142" rx="18" fill="#0d1117"/>
+  <rect x="1" y="1" width="898" height="142" rx="18" fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+  <rect x="542" y="7" width="349" height="130" rx="15" fill="url(#dots)"/>
+  <text x="32" y="61" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-1.25" fill="#f0f6fc">PathForge AI</text>
+  <path d="M845 49L869 25M848 25H869V46" stroke="#bc8cff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g>
+    <g transform="translate(34.0 83)">
+      <rect width="106.5" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="53.3" y="28" fill="#e6edf3" text-anchor="middle" font-size="25" font-family="Consolas, monospace">React</text>
+    </g>
+    <g transform="translate(152.5 83)">
+      <rect width="137.9" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="68.9" y="28" fill="#e6edf3" text-anchor="middle" font-size="25" font-family="Consolas, monospace">FastAPI</text>
+    </g>
+    <g transform="translate(302.4 83)">
+      <rect width="185.0" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="92.5" y="28" fill="#e6edf3" text-anchor="middle" font-size="25" font-family="Consolas, monospace">PostgreSQL</text>
+    </g>
+  </g>
+  <g color="#bc8cff" transform="translate(697 72)">
+    <defs><path id="road" d="M-106 33H-63Q-47 33-47 17V13Q-47-3-31-3H6Q22-3 22-19V-21Q22-37 38-37H82" pathLength="100"/></defs>
+    <g stroke="currentColor" fill="none" stroke-linecap="round">
+      <use href="#road" opacity=".5" stroke-width="6"/>
+      <use href="#road" stroke="#d9b8ff" stroke-width="6" class="route" stroke-dasharray="100 100"/>
+      <g fill="#201833" stroke-width="4">
+        <circle cx="-106" cy="33" r="9"/><circle cx="-47" cy="15" r="9"/><circle cx="22" cy="-20" r="9"/>
+      </g>
+      <circle cx="84" cy="-37" r="18" fill="#2e2046" stroke-width="3"/>
+      <path d="M76-37L82-31 93-43" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

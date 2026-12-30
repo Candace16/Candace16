@@ -9,20 +9,25 @@ Hi, I’m Anjali 👋 I’m a B.Tech student in Computer Science at Graphic Era 
 
 ## Selected projects
 
-**[AgriSense](https://github.com/Candace16/AgriSense)** · `Python` `TensorFlow` `Flower`  
-I simulate federated learning across five nodes to train a crop disease classifier. Users can check a leaf photo and see local outbreak alerts in Hindi or English.
+<a href="https://github.com/Candace16/AgriSense"><img src="./assets/projects/agrisense.svg" width="100%" alt="AgriSense repository · Python · TensorFlow · Flower" /></a>
 
-**[DistKV](https://github.com/Candace16/DistKV)** · `Java 17` `Docker`  
-I built an in-memory key-value store that distributes keys across nodes with consistent hashing, replicates writes and replays a log after a crash.
+I simulate federated training across five nodes to detect crop diseases from leaf photos. AgriSense shows local alerts in Hindi and English.
 
-**[PathForge AI](https://github.com/Candace16/pathforge-ai)** · [Live preview](https://pathforge-hcl-live.vercel.app) · `React` `FastAPI` `PostgreSQL`  
-Enter a career goal, your current skills and your weekly study time to see what to learn first and compare study schedules.
+<a href="https://github.com/Candace16/DistKV"><img src="./assets/projects/distkv.svg" width="100%" alt="DistKV repository · Java 17 · Docker" /></a>
 
-**[LegalEase](https://github.com/Candace16/LegalAi)** · `LangChain` `ChromaDB` `IndicTrans2`  
-LegalEase summarizes Indian legal documents in plain language, translates summaries into eight Indian languages and answers questions with citations to the source.
+I built an in-memory key-value store that uses consistent hashing to distribute keys, replicates writes and replays a log after a crash.
 
-**[TalkTrack](https://github.com/Candace16/TalkTrack)** · `TypeScript` `Whisper` `pyannote.audio`  
-Follow a live transcript, see who said what and review a meeting summary without replaying the recording.
+<a href="https://github.com/Candace16/pathforge-ai"><img src="./assets/projects/pathforge-ai.svg" width="100%" alt="PathForge AI repository · React · FastAPI · PostgreSQL" /></a>
+
+Compare study plans based on your career goal, current skills and weekly study time. [Try the live preview →](https://pathforge-hcl-live.vercel.app)
+
+<a href="https://github.com/Candace16/LegalAi"><img src="./assets/projects/legalease.svg" width="100%" alt="LegalEase repository · LangChain · ChromaDB · IndicTrans2" /></a>
+
+Read a plain-language summary of an Indian legal document in one of eight Indian languages. Ask a question and see which passages support the answer.
+
+<a href="https://github.com/Candace16/TalkTrack"><img src="./assets/projects/talktrack.svg" width="100%" alt="TalkTrack repository · TypeScript · Whisper · pyannote.audio" /></a>
+
+Follow a live transcript with speaker labels, then use the meeting summary to find out who said what without replaying the recording.
 
 ## Tech stack
 

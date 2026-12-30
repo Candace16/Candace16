@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="144" viewBox="0 0 900 144" role="img" aria-labelledby="title">
+  <title id="title">AgriSense · Python · TensorFlow · Flower</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes scan {
+      0%, 100% { transform: translateY(-39px) }
+      50% { transform: translateY(39px) }
+    }
+    .scan { animation: scan 4.8s ease-in-out infinite }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="0">
+      <stop offset=".51" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#56d364" stop-opacity=".11"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.65" fill="#56d364" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="142" rx="18" fill="#0d1117"/>
+  <rect x="1" y="1" width="898" height="142" rx="18" fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+  <rect x="542" y="7" width="349" height="130" rx="15" fill="url(#dots)"/>
+  <text x="32" y="61" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-1.25" fill="#f0f6fc">AgriSense</text>
+  <path d="M845 49L869 25M848 25H869V46" stroke="#56d364" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g>
+    <g transform="translate(34.0 83)">
+      <rect width="122.2" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="61.1" y="28" fill="#e6edf3" text-anchor="middle" font-size="25" font-family="Consolas, monospace">Python</text>
+    </g>
+    <g transform="translate(168.2 83)">
+      <rect width="185.0" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="92.5" y="28" fill="#e6edf3" text-anchor="middle" font-size="25" font-family="Consolas, monospace">TensorFlow</text>
+    </g>
+    <g transform="translate(365.2 83)">
+      <rect width="122.2" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="61.1" y="28" fill="#e6edf3" text-anchor="middle" font-size="25" font-family="Consolas, monospace">Flower</text>
+    </g>
+  </g>
+  <g color="#56d364" transform="translate(697 72)">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path opacity=".72" d="M-82-21V-42H-60 M60-42H82V-21 M82 21V42H60 M-60 42H-82V21"/>
+      <path d="M-39 25C-59-28-3-38 43-42C44 5 30 51-27 37Z" fill="currentColor" fill-opacity=".16"/>
+      <path d="M-53 46L24-25 M-17 13L-20-13 M-17 13L12 14 M4-6L4-24 M4-6L22-6"/>
+    </g>
+    <g class="scan" fill="currentColor">
+      <rect x="-71" y="-6" width="142" height="12" rx="6" opacity=".18"/>
+      <rect x="-71" y="-2" width="142" height="4" rx="2" fill="#aff5b4"/>
+      <circle cx="-71" r="4"/><circle cx="71" r="4"/>
+    </g>
+  </g>
+</svg>

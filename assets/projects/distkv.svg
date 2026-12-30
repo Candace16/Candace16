@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="144" viewBox="0 0 900 144" role="img" aria-labelledby="title">
+  <title id="title">DistKV · Java 17 · Docker</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes replicate {
+      0%, 15% { stroke-dashoffset: 115; opacity: 0 }
+      21%, 75% { opacity: 1 }
+      84%, 100% { stroke-dashoffset: 0; opacity: 0 }
+    }
+    .packets { animation: replicate 3.8s ease-in-out infinite }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="0">
+      <stop offset=".51" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity=".11"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.65" fill="#58a6ff" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="142" rx="18" fill="#0d1117"/>
+  <rect x="1" y="1" width="898" height="142" rx="18" fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+  <rect x="542" y="7" width="349" height="130" rx="15" fill="url(#dots)"/>
+  <text x="32" y="61" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" font-size="46" letter-spacing="-1.25" fill="#f0f6fc">DistKV</text>
+  <path d="M845 49L869 25M848 25H869V46" stroke="#58a6ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g>
+    <g transform="translate(34.0 83)">
+      <rect width="137.9" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="68.9" y="28" fill="#e6edf3" text-anchor="middle" font-size="25" font-family="Consolas, monospace">Java 17</text>
+    </g>
+    <g transform="translate(183.9 83)">
+      <rect width="122.2" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="61.1" y="28" fill="#e6edf3" text-anchor="middle" font-size="25" font-family="Consolas, monospace">Docker</text>
+    </g>
+  </g>
+  <g color="#58a6ff" transform="translate(697 72)">
+    <defs>
+      <path id="wires" d="M-74 0H-55C-33 0-39-32-15-32H46M-74 0H-55C-33 0-39 32-15 32H46" pathLength="200"/>
+      <g id="server" stroke="currentColor" stroke-width="3.5" fill="#0f243b">
+        <path d="M-25-10V10A25 8 0 0 0 25 10V-10"/>
+        <ellipse cy="-10" rx="25" ry="8"/>
+        <path d="M-25 0A25 8 0 0 0 25 0" fill="none"/>
+      </g>
+    </defs>
+    <g stroke-linecap="round" fill="none">
+      <use href="#wires" stroke="currentColor" stroke-width="4" opacity=".75"/>
+      <use href="#wires" class="packets" stroke="#cae8ff" stroke-width="7" stroke-dasharray="10 90" stroke-dashoffset="52"/>
+    </g>
+    <use href="#server" transform="translate(-78 0) scale(1.25)"/>
+    <use href="#server" x="70" y="-32"/><use href="#server" x="70" y="32"/>
+  </g>
+</svg>
