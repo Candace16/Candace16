@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title">
+  <title id="title">122 contributions, current streak 2 days, longest streak 3 days</title>
+  <style>
+    text { text-anchor:middle; font-family:"Segoe UI",Ubuntu,sans-serif }
+    .label { font-size:14px; fill:#56d364 }
+    .number { font-weight:700; font-size:28px; fill:#f6fbff }
+    .dates { fill:#c9d1d9 }
+    @keyframes draw {
+      0% { stroke-dashoffset:100 }
+      32%,94% { stroke-dashoffset:0; opacity:1 }
+      100% { stroke-dashoffset:0; opacity:0 }
+    }
+    @keyframes flicker {
+      0%,100% { transform:scale(1); fill:#58a6ff }
+      34% { transform:scale(.96,1.11) skewX(-3deg); fill:#91cbff }
+      68% { transform:scale(1.04,.95) skewX(2deg); fill:#58a6ff }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .progress { animation:draw 8s ease-in-out infinite; stroke-dasharray:100 100 }
+      .flame { animation:flicker 1.9s ease-in-out infinite }
+    }
+  </style>
+  <rect width="495" height="195" rx="4.5" fill="#0d1117"/>
+  <path d="M165 28V170M330 28V170" stroke="#30363d"/>
+  <g transform="translate(82.5 0)">
+    <text class="number" y="80">122</text>
+    <text class="label" y="116">Total Contributions</text>
+    <text class="dates" y="146" font-size="12">Apr 8, 2024 - Present</text>
+  </g>
+  <g transform="translate(412.5 0)">
+    <text class="number" y="80">3</text>
+    <text class="label" y="116">Longest Streak</text>
+    <text class="dates" y="146" font-size="11">Oct 11, 2025 - Oct 13, 2025</text>
+  </g>
+  <g transform="translate(247.5 71)">
+    <g fill="none" stroke-width="5" stroke-linecap="round">
+      <path d="M14 -37.47 A40 40 0 1 1 -14 -37.47" stroke="#193924"/>
+      <path class="progress" d="M14 -37.47 A40 40 0 1 1 -14 -37.47" pathLength="100" stroke="#56d364"/>
+    </g>
+    <g transform="translate(0 -29)">
+      <path class="flame" fill="#58a6ff" fill-rule="evenodd" d="M1 -23C4 -18 9 -14 9 -8A9 9 0 1 1 -9 -8Q-9 -13 -5 -17Q-5 -11 -2 -12C2 -13 2 -19 1 -23ZM4 -12Q3 -9 -1 -8C-6 -6 -3 -2 0 -2Q6 -2 4 -12Z"/>
+    </g>
+    <text class="number" y="9">2</text>
+    <text class="label" font-weight="700" y="69">Current Streak</text>
+    <text class="dates" y="95" font-size="12">Dec 29 - Dec 30</text>
+  </g>
+</svg>
