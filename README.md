@@ -31,10 +31,10 @@ Follow a live transcript, see who said what and review a meeting summary without
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Candace16&amp;hide_border=true&amp;background=0D1117&amp;ring=56D364&amp;fire=58A6FF&amp;currStreakNum=F6FBFF&amp;sideNums=F6FBFF&amp;currStreakLabel=56D364&amp;sideLabels=56D364&amp;dates=C9D1D9&amp;stroke=30363D" alt="GitHub contributions, current streak and longest streak" />
+  <img src="https://raw.githubusercontent.com/Candace16/Candace16/profile-cards/streak.svg" alt="GitHub contributions, current streak and longest streak" />
 </p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Candace16&amp;bg_color=0D1117&amp;color=C9D1D9&amp;line=56D364&amp;point=58A6FF&amp;area=true&amp;area_color=238636&amp;hide_border=true&amp;custom_title=Daily%20contributions" width="100%" alt="Daily GitHub contributions over the past month" />
+<img src="https://raw.githubusercontent.com/Candace16/Candace16/profile-cards/activity.svg" width="100%" alt="Daily GitHub contributions over the past month" />
 
 ---
 
