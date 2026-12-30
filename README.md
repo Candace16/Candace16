@@ -1,85 +1,29 @@
-<!-- Header Section -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20there,%20I'm%20Anjali!&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%"/>
+<img src="./assets/foothills.svg" width="100%" alt="Anjali Padaliya • Machine learning and distributed systems" />
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+%26+ML+Engineer;Generation+Google+Scholar;Full-Stack+Developer;NLP+Enthusiast;Building+intelligent+systems&center=true&width=500&height=45&font=Fira+Code&color=36BCF7&vCenter=true&pause=1000">
-</div>
+**2025 Generation Google Scholar (APAC)** · [LinkedIn](https://www.linkedin.com/in/anjali-padaliya-7a288b308/) · [Email](mailto:padaliaanjali8@gmail.com)
 
----
+Hi, I’m Anjali 👋 I’m a B.Tech student in Computer Science at Graphic Era Hill University. I build full-stack apps, and lately I’ve been exploring two questions.
 
-## 🧠 About Me
+- Can we train a shared model without collecting everyone’s photos in one place?
+- How does a database recover after a crash?
 
-* 🎓 B.Tech Computer Science student at Graphic Era Hill University (Alumni: JNV Almora)
-* 🌍 Based in Haldwani, India
-* 💡 Currently focused on **AI/ML, NLP, and Federated Learning**
-* 🏆 Generation Google Scholar (APAC) 2025
-* ⚡ Fun fact: **I love participating in hackathons and building scalable systems!**
+## Selected projects
 
----
+**[AgriSense](https://github.com/Candace16/AgriSense)** · `Python` `TensorFlow` `Flower`  
+I simulate federated learning across five nodes to train a crop disease classifier. Users can check a leaf photo and see local outbreak alerts in Hindi or English.
 
-## 🛠️ Tech Stack & Tools
+**[DistKV](https://github.com/Candace16/DistKV)** · `Java 17` `Docker`  
+I built an in-memory key-value store that distributes keys across nodes with consistent hashing, replicates writes and replays a log after a crash.
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,java,js,c,bash,tensorflow,opencv,fastapi,flask,react,nextjs,nodejs,express,mongodb,mysql,sqlite,redis,git,github,grafana,linux,aws,azure,docker,kubernetes&perline=9" />
-  </a>
-</p>
+**[PathForge AI](https://github.com/Candace16/pathforge-ai)** · [Live preview](https://pathforge-hcl-live.vercel.app) · `React` `FastAPI` `PostgreSQL`  
+Enter a career goal, your current skills and your weekly study time to see what to learn first and compare study schedules.
 
----
+**[LegalEase](https://github.com/Candace16/LegalAi)** · `LangChain` `ChromaDB` `IndicTrans2`  
+LegalEase summarizes Indian legal documents in plain language, translates summaries into eight Indian languages and answers questions with citations to the source.
 
-## 🚀 Projects
-
-### ⚖️ LegalEase
-A Multilingual Indian Legal Document Summarizer built with Python, LangChain, FastAPI, ChromaDB, and React. Features an NLP pipeline for RAG-based Q&A and translation across 8 Indian languages.
-
-### 🌱 AgriSense
-Crop Disease Detection pipeline using Federated Learning (Flower), TensorFlow, and OpenCV. Features a React dashboard for real-time disease predictions and alerts.
-
-### 🎙️ TalkTrack
-Real-Time Meeting Intelligence with Speaker Diarization using Whisper, PyAnnote, LangChain, and WebSockets. Generates speaker-wise contributions and LLM-powered summaries.
+**[TalkTrack](https://github.com/Candace16/TalkTrack)** · `TypeScript` `Whisper` `pyannote.audio`  
+Follow a live transcript, see who said what and review a meeting summary without replaying the recording.
 
 ---
 
-## 🔥 GitHub Streak & Analytics
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Candace16&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Candace16&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7" height="195" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Candace16&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7" height="195" alt="Top Languages" />
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Candace16&bg_color=0D1117&color=36BCF7&line=36BCF7&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/anjali-padaliya-7a288b308/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="mailto:padaliaanjali8@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>⭐ Thanks for visiting my profile!</b>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Candace16&label=Profile%20views&color=36BCF7&style=flat-square" alt="Profile Views" />
-</p>
+I’m based in Haldwani, India, and studied at JNV Almora. I love hackathons and enjoy swapping ideas about multilingual NLP. [Let’s connect](https://www.linkedin.com/in/anjali-padaliya-7a288b308/).
