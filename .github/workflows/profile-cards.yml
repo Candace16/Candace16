@@ -1,0 +1,46 @@
+name: Refresh profile cards
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-cards.yml'
+      - 'scripts/profile-cards.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'Candace16/Candace16'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render public statistics
+        run: node scripts/profile-cards.mjs "$RUNNER_TEMP"
+      - name: Publish changed cards on the dedicated branch
+        if: success() || failure()
+        run: |
+          if git ls-remote --exit-code --heads origin refs/heads/profile-cards; then
+            git fetch --depth=1 origin refs/heads/profile-cards
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan profile-cards
+          fi
+          for card in streak.svg activity.svg; do
+            if test -s "$RUNNER_TEMP/$card"; then
+              cp "$RUNNER_TEMP/$card" "$card"
+              git add -- "$card"
+            fi
+          done
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh public profile statistics"
+            git push origin HEAD:refs/heads/profile-cards
+          fi
