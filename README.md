@@ -26,7 +26,7 @@ Follow a live transcript, see who said what and review a meeting summary without
 
 ## Tech stack
 
-<img src="./assets/tech-stack.svg?v=2" width="100%" alt="Languages: Python, Java, C++, C, JavaScript, Bash. AI &amp; APIs: TensorFlow, OpenCV, FastAPI, Flask, Node.js, Express. Web &amp; data: React, Next.js, MongoDB, MySQL, SQLite, Redis. Dev tools: Git, GitHub, Linux, Grafana. Cloud: AWS, Azure, Docker, Kubernetes." />
+<img src="https://github.com/Candace16/Candace16/raw/c3f06d8b4aaeff5837a719ddc0ab730e64fd7955/assets/tech-stack.svg" width="100%" alt="Languages: Python, Java, C++, C, JavaScript, Bash. AI &amp; APIs: TensorFlow, OpenCV, FastAPI, Flask, Node.js, Express. Web &amp; data: React, Next.js, MongoDB, MySQL, SQLite, Redis. Dev tools: Git, GitHub, Linux, Grafana. Cloud: AWS, Azure, Docker, Kubernetes." />
 
 ## GitHub activity
 
