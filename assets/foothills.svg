@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img" aria-labelledby="title desc">
+  <title id="title">Anjali Padaliya</title>
+  <desc id="desc">Machine learning and distributed systems. A constellation above the Himalayan foothills at sunrise.</desc>
+  <defs>
+    <linearGradient id="dawn" x1="0" x2="1" y1="0.3" y2="0.65">
+      <stop stop-color="#0b2031"/><stop offset=".46" stop-color="#103448"/><stop offset="1" stop-color="#317782"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffe5aa" stop-opacity=".65"/><stop offset="1" stop-color="#ffa67f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffedba"/><stop offset="1" stop-color="#ff9e75"/>
+    </linearGradient>
+    <path id="star" d="M0-6 1-1 6 0 1 1 0 6-1 1-6 0-1-1Z"/>
+    <path id="fir" d="M0 0-5 13-2 12-8 23-4 22-10 33-1 31V37H1V31L10 33 4 22 8 23 2 12 5 13Z"/>
+    <clipPath id="frame"><rect width="1000" height="210" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="210" fill="url(#dawn)"/>
+    <ellipse cx="833" cy="116" rx="226" ry="164" fill="url(#light)"/>
+    <circle cx="833" cy="108" r="58" fill="url(#sun)"/>
+    <g fill="#ccfff2">
+      <use href="#star" x="553" y="72"/><use href="#star" x="791" y="26"/><use href="#star" x="930" y="55"/>
+      <path d="M590 105 634 58 681 68 716 30 757 46" stroke="#a3e7dd" stroke-opacity=".6" stroke-width="1.5" fill="none"/>
+      <circle cx="590" cy="105" r="3"/><circle cx="634" cy="58" r="4"/><circle cx="681" cy="68" r="3"/><circle cx="716" cy="30" r="4"/><circle cx="757" cy="46" r="2.5"/>
+      <circle cx="565" cy="24" r="1.5"/><circle cx="607" cy="43" r="1.5"/><circle cx="680" cy="21" r="1"/><circle cx="739" cy="72" r="1.5"/><circle cx="903" cy="30" r="1.5"/><circle cx="964" cy="20" r="1.5"/><circle cx="865" cy="40" r="1"/>
+    </g>
+    <path fill="#538a8d" d="M475 210 625 130 648 135 712 95 735 106 764 94 853 141 960 78 1000 105V210Z"/>
+    <path fill="#2c6573" d="M504 210 647 148 688 124 707 127 773 74 797 95 804 94 857 134 890 111 922 120 1000 66V210Z"/>
+    <path fill="#17465c" d="M773 74 797 95 804 94 857 134 873 163 813 137 800 121 790 122Z"/>
+    <path fill="#ffe6bc" d="M725 112 773 74 797 95 804 94 829 113 804 103 801 107 780 93 784 107 772 98 754 115 758 101 744 110 747 104Z"/>
+    <path fill="#e6f4de" d="M945 104 1000 66V85L987 91 989 85 974 100 970 95Z"/>
+    <path fill="#19485b" d="M460 210 531 174 582 161 623 141 649 142 705 116 725 130 741 132 783 157 855 178 1000 118V210Z"/>
+    <path fill="#0d3446" d="M0 178Q100 164 191 187T401 185L507 163 572 176 638 166 722 185 793 166 833 159 875 141 916 138 1000 99V210H0Z"/>
+    <path fill="#081f30" d="M0 184Q80 171 160 192T362 202Q480 176 540 184T700 196L797 188 877 164 953 154 1000 130V210H0Z"/>
+    <g fill="#081f30">
+      <use href="#fir" transform="translate(829 162) scale(.55)"/><use href="#fir" transform="translate(846 151) scale(.8)"/>
+      <use href="#fir" transform="translate(866 154) scale(.5)"/><use href="#fir" transform="translate(907 135) scale(.8)"/>
+      <use href="#fir" transform="translate(927 118) scale(1.3)"/><use href="#fir" transform="translate(949 127) scale(.9)"/>
+      <use href="#fir" transform="translate(975 90) scale(1.7)"/><use href="#fir" transform="translate(995 105) scale(1.1)"/>
+    </g>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <text x="43" y="95" font-size="66" font-weight="700" letter-spacing="-2" fill="#f6fbff">Anjali Padaliya</text>
+      <text x="46" y="138" font-size="26" font-weight="500" fill="#a0f0dc">Machine learning &amp; distributed systems</text>
+    </g>
+  </g>
+</svg>
