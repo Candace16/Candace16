@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title">
-  <title id="title">134 contributions, current streak 2 days, longest streak 3 days</title>
+  <title id="title">134 contributions, current streak 0 days, longest streak 3 days</title>
   <style>
     text { text-anchor:middle; font-family:"Segoe UI",Ubuntu,sans-serif }
     .label { font-size:14px; fill:#56d364 }
@@ -40,8 +40,8 @@
     <g transform="translate(0 -29)">
       <path class="flame" fill="#58a6ff" fill-rule="evenodd" d="M1 -23C4 -18 9 -14 9 -8A9 9 0 1 1 -9 -8Q-9 -13 -5 -17Q-5 -11 -2 -12C2 -13 2 -19 1 -23ZM4 -12Q3 -9 -1 -8C-6 -6 -3 -2 0 -2Q6 -2 4 -12Z"/>
     </g>
-    <text class="number" y="9">2</text>
+    <text class="number" y="9">0</text>
     <text class="label" font-weight="700" y="69">Current Streak</text>
-    <text class="dates" y="95" font-size="12">Dec 29 - Dec 30</text>
+    <text class="dates" y="95" font-size="12">Jan 1</text>
   </g>
 </svg>
